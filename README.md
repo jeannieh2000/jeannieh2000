@@ -40,15 +40,18 @@ Feel free to check out my CV or reach out to me via my LinkedIn profile or email
 
 
 ### CONNECT WITH ME
+### Connect with me
+
 <p>
-  <a href="www.linkedin.com/in/jeannie-huang-7a6190194" target="_blank">
+  <a href="https://www.linkedin.com/in/jeannie-huang-7a6190194" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28" />
   </a>
   &nbsp;&nbsp;
-  <a href="[https://www.facebook.com/YOUR_FACEBOOK_ID](https://www.facebook.com/tinghsuanh)" target="_blank">
+  <a href="https://www.facebook.com/tinghsuanh" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" width="28" />
   </a>
 </p>
+
 
 ### PROFICIENCY
 #### Languages and Tools:
